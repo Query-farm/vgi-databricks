@@ -1,6 +1,6 @@
 [project]
 name = "vgi-databricks-worker"
-version = "0.2.0"
+version = "0.2.1"
 description = "The Databricks workspace control plane (jobs, runs, clusters, SQL warehouses, query history, pipelines) as SQL tables in DuckDB (a Query.Farm VGI worker)."
 readme = "README.md"
 license = "0BSD"
